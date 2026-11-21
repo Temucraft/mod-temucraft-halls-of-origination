@@ -1,5 +1,7 @@
 # mod-temucraft-halls-of-origination
 
+> **This module has moved into [mod-temucraft-instances](https://github.com/Temucraft/mod-temucraft-instances).** This repository is kept read-only for its history. Don't install both: use mod-temucraft-instances.
+
 Halls of Origination (dungeon): Temple Guardian Anhuur, Earthrager Ptah, Anraphet, Isiset, Ammunae, Setesh and Rajh.
 
 The scripts are the Cataclysm (4.3.4) scripts of the Cataclysm Preservation Project's TrinityCore fork for Halls of Origination, ported to AzerothCore 3.3.5a. The ported files keep
